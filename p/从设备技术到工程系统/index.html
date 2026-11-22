@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr">
+    <head>
+        
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+<script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="从设备技术到工程系统——工程师的认知升级 一、核心认知 工程师的成长不仅是掌握更多设备原理、设计方法和技术工具，更重要的是逐渐建立对整个工程系统的理解能力。\n初级阶段关注：\n这个设备是什么？它的工作原理是什么？如何设计、安装和调试？\n">
+<title>从设备技术到工程系统</title>
+
+<link rel='canonical' href='https://teaize.github.io/p/%E4%BB%8E%E8%AE%BE%E5%A4%87%E6%8A%80%E6%9C%AF%E5%88%B0%E5%B7%A5%E7%A8%8B%E7%B3%BB%E7%BB%9F/'>
+
+<link rel="stylesheet" href="/scss/style.min.ab8d6b4458219aa4a263341027c8a95dfe1d16e76f9a7d3f9923e067ad40dcbf.css"><meta property='og:title' content="从设备技术到工程系统">
+<meta property='og:description' content="从设备技术到工程系统——工程师的认知升级 一、核心认知 工程师的成长不仅是掌握更多设备原理、设计方法和技术工具，更重要的是逐渐建立对整个工程系统的理解能力。\n初级阶段关注：\n这个设备是什么？它的工作原理是什么？如何设计、安装和调试？\n">
+<meta property='og:url' content='https://teaize.github.io/p/%E4%BB%8E%E8%AE%BE%E5%A4%87%E6%8A%80%E6%9C%AF%E5%88%B0%E5%B7%A5%E7%A8%8B%E7%B3%BB%E7%BB%9F/'>
+<meta property='og:site_name' content='Coffity&#39;s Blog'>
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:published_time' content='2026-11-22T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2026-11-22T00:00:00&#43;00:00'/>
+<meta name="twitter:title" content="从设备技术到工程系统">
+<meta name="twitter:description" content="从设备技术到工程系统——工程师的认知升级 一、核心认知 工程师的成长不仅是掌握更多设备原理、设计方法和技术工具，更重要的是逐渐建立对整个工程系统的理解能力。\n初级阶段关注：\n这个设备是什么？它的工作原理是什么？如何设计、安装和调试？\n">
+    <link rel="shortcut icon" href="/coffeelize.ico" />
+
+    </head>
+    <body class="
+    article-page
+    ">
+    <script>
+        (function() {
+            const colorSchemeKey = 'StackColorScheme';
+            if(!localStorage.getItem(colorSchemeKey)){
+                localStorage.setItem(colorSchemeKey, "auto");
+            }
+        })();
+    </script><script>
+    (function() {
+        const colorSchemeKey = 'StackColorScheme';
+        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
+            
+
+            document.documentElement.dataset.scheme = 'dark';
+        } else {
+            document.documentElement.dataset.scheme = 'light';
+        }
+    })();
+</script>
+<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
+    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="切换菜单">
+        <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+        </span>
+    </button>
+
+    <header>
+        
+            
+            <figure class="site-avatar">
+                <a href="/">
+                
+                    
+                    
+                    
+                        
+                        <img src="/img/avatar_hu_cf9b28557ea5114f.png" width="300"
+                            height="300" class="site-logo" loading="lazy" alt="Avatar">
+                    
+                
+                </a>
+                
+                    <span class="emoji">🍥</span>
+                
+            </figure>
+            
+        
+        
+        <div class="site-meta">
+            <h1 class="site-name"><a href="/">Coffity&#39;s Blog</a></h1>
+            <h2 class="site-description">吹灭读书灯，一身都是月</h2>
+        </div>
+    </header><ol class="menu-social">
+            
+                <li>
+                    <a 
+                        href='https://github.com/teaize'
+                        target="_blank"
+                        title="GitHub"
+                        rel="me"
+                    >
+                        
+                        
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-github" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" />
+</svg>
+
+
+
+                        
+                    </a>
+                </li>
+            
+        </ol><ol class="menu" id="main-menu">
+        
+        
+        
+        <li >
+            <a href='/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <polyline points="5 12 3 12 12 3 21 12 19 12" />
+  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+</svg>
+
+
+
+                
+                <span>主页</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/notes/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>Notes</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/%E5%85%B3%E4%BA%8E/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-user" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="7" r="4" />
+  <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+</svg>
+
+
+
+                
+                <span>关于</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/archives/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <rect x="3" y="4" width="18" height="4" rx="2" />
+  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
+  <line x1="10" y1="12" x2="14" y2="12" />
+</svg>
+
+
+
+                
+                <span>Archives</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/search/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="10" cy="10" r="7" />
+  <line x1="21" y1="21" x2="15" y2="15" />
+</svg>
+
+
+
+                
+                <span>Search</span>
+            </a>
+        </li>
+        
+        
+        <li >
+            <a href='/links/' >
+                
+                
+                
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
+  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
+</svg>
+
+
+
+                
+                <span>Links</span>
+            </a>
+        </li>
+        
+        <li class="menu-bottom-section">
+            <ol class="menu">
+                    
+                        <li id="i18n-switch">  
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-language" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M4 5h7" />
+  <path d="M9 3v2c0 4.418 -2.239 8 -5 8" />
+  <path d="M5 9c-.003 2.144 2.952 3.908 6.7 4" />
+  <path d="M12 20l4 -9l4 9" />
+  <path d="M19.1 18h-6.2" />
+</svg>
+
+
+
+                            <select name="language" title="language" onchange="window.location.href = this.selectedOptions[0].value">
+                                
+                                    <option value="https://teaize.github.io/" selected>中文</option>
+                                
+                                    <option value="https://teaize.github.io/en/" >English</option>
+                                
+                            </select>
+                        </li>
+                    
+                
+
+                
+                    <li id="dark-mode-toggle">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="8" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="16" cy="12" r="2" />
+  <rect x="2" y="6" width="20" height="12" rx="6" />
+</svg>
+
+
+
+                        <span>暗色模式</span>
+                    </li>
+                
+            </ol>
+        </li>
+    </ol>
+</aside>
+
+    <aside class="sidebar right-sidebar sticky">
+        
+            
+                
+    <section class="widget archives">
+        <div class="widget-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-hash" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <line x1="5" y1="9" x2="19" y2="9" />
+  <line x1="5" y1="15" x2="19" y2="15" />
+  <line x1="11" y1="4" x2="7" y2="20" />
+  <line x1="17" y1="4" x2="13" y2="20" />
+</svg>
+
+
+
+        </div>
+        <h2 class="widget-title section-title">目录</h2>
+        
+        <div class="widget--toc">
+            <nav id="TableOfContents">
+  <ol>
+    <li><a href="#一核心认知">一、核心认知</a></li>
+    <li><a href="#二工程知识的四个层级">二、工程知识的四个层级</a>
+      <ol>
+        <li><a href="#1-第一层物理原理">1. 第一层：物理原理</a></li>
+        <li><a href="#2-第二层设备技术">2. 第二层：设备技术</a></li>
+        <li><a href="#3-第三层工程系统">3. 第三层：工程系统</a></li>
+        <li><a href="#4-第四层生产运行与安全管理">4. 第四层：生产运行与安全管理</a></li>
+      </ol>
+    </li>
+    <li><a href="#三设备技术与工程系统的本质区别">三、设备技术与工程系统的本质区别</a></li>
+    <li><a href="#四什么是工程系统">四、什么是工程系统？</a>
+      <ol>
+        <li><a href="#1-目标objective">1. 目标（Objective）</a></li>
+        <li><a href="#2-输入input">2. 输入（Input）</a></li>
+        <li><a href="#3-组成部分components">3. 组成部分（Components）</a></li>
+        <li><a href="#4-接口interface">4. 接口（Interface）</a></li>
+        <li><a href="#5-约束constraints">5. 约束（Constraints）</a></li>
+        <li><a href="#6-输出output">6. 输出（Output）</a></li>
+      </ol>
+    </li>
+    <li><a href="#五以-cems-为例从设备到系统">五、以 CEMS 为例：从设备到系统</a>
+      <ol>
+        <li><a href="#51-测量链路">5.1 测量链路</a></li>
+        <li><a href="#52-系统可靠性">5.2 系统可靠性</a></li>
+      </ol>
+    </li>
+    <li><a href="#六工程系统最重要的思维方式关注接口">六、工程系统最重要的思维方式：关注接口</a>
+      <ol>
+        <li><a href="#61-机械接口">6.1 机械接口</a></li>
+        <li><a href="#62-电气接口">6.2 电气接口</a></li>
+        <li><a href="#63-信号接口">6.3 信号接口</a></li>
+        <li><a href="#64-通信接口">6.4 通信接口</a></li>
+        <li><a href="#65-控制接口">6.5 控制接口</a></li>
+      </ol>
+    </li>
+    <li><a href="#七系统工程中的功能分解">七、系统工程中的功能分解</a>
+      <ol>
+        <li><a href="#总体目标">总体目标</a></li>
+        <li><a href="#功能分解">功能分解</a></li>
+      </ol>
+    </li>
+    <li><a href="#八工程系统不仅需要功能还需要安全约束">八、工程系统不仅需要功能，还需要安全约束</a></li>
+    <li><a href="#九从设备设计转向系统设计工程师需要改变哪些思维">九、从设备设计转向系统设计，工程师需要改变哪些思维？</a>
+      <ol>
+        <li><a href="#思维一从关注设备参数转向关注系统性能">思维一：从关注设备参数转向关注系统性能</a></li>
+        <li><a href="#思维二从关注单点故障转向关注故障传播">思维二：从关注单点故障转向关注故障传播</a></li>
+        <li><a href="#思维三从关注设备连接转向关注接口">思维三：从关注设备连接转向关注接口</a></li>
+        <li><a href="#思维四从关注正常运行转向关注全生命周期">思维四：从关注正常运行转向关注全生命周期</a></li>
+        <li><a href="#思维五从个人经验转向标准化可验证的流程">思维五：从个人经验转向标准化、可验证的流程</a></li>
+      </ol>
+    </li>
+    <li><a href="#十如何在日常工作中培养系统工程思维">十、如何在日常工作中培养系统工程思维？</a>
+      <ol>
+        <li><a href="#-目标">① 目标</a></li>
+        <li><a href="#-组成">② 组成</a></li>
+        <li><a href="#-流程">③ 流程</a></li>
+        <li><a href="#-接口">④ 接口</a></li>
+        <li><a href="#-约束">⑤ 约束</a></li>
+        <li><a href="#-故障">⑥ 故障</a></li>
+        <li><a href="#-安全">⑦ 安全</a></li>
+        <li><a href="#-验证">⑧ 验证</a></li>
+      </ol>
+    </li>
+    <li><a href="#十一总结">十一、总结</a></li>
+  </ol>
+</nav>
+        </div>
+    </section>
+
+            
+        
+    </aside>
+
+
+            <main class="main full-width">
+    <article class="main-article">
+    <header class="article-header">
+
+    <div class="article-details">
+    
+
+    <div class="article-title-wrapper">
+        <h2 class="article-title">
+            <a href="/p/%E4%BB%8E%E8%AE%BE%E5%A4%87%E6%8A%80%E6%9C%AF%E5%88%B0%E5%B7%A5%E7%A8%8B%E7%B3%BB%E7%BB%9F/">从设备技术到工程系统</a>
+        </h2>
+    
+        
+    </div>
+
+    
+    
+    
+    
+    <footer class="article-time">
+        
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
+  <circle cx="18" cy="18" r="4" />
+  <path d="M15 3v4" />
+  <path d="M7 3v4" />
+  <path d="M3 11h16" />
+  <path d="M18 16.496v1.504l1 1" />
+</svg>
+                <time class="article-time--published">2026-11-22</time>
+            </div>
+        
+
+        
+    </footer>
+    
+
+    
+</div>
+
+</header>
+
+    <section class="article-content">
+    
+    
+    <h1 id="从设备技术到工程系统工程师的认知升级">从设备技术到工程系统——工程师的认知升级
+</h1><h2 id="一核心认知">一、核心认知
+</h2><p>工程师的成长不仅是掌握更多设备原理、设计方法和技术工具，更重要的是逐渐建立对<strong>整个工程系统的理解能力</strong>。</p>
+<p>初级阶段关注：</p>
+<blockquote>
+<p>这个设备是什么？它的工作原理是什么？如何设计、安装和调试？</p>
+</blockquote>
+<p>更高阶段关注：</p>
+<blockquote>
+<p>这个设备为什么存在？它与其他设备有什么关系？它在整个系统中承担什么功能？发生异常时会影响哪些环节？如何保证整个系统安全、稳定、可靠地运行？</p>
+</blockquote>
+<p>这实际上是从 <strong>设备技术（Equipment Engineering）</strong> 向 <strong>系统工程（Systems Engineering）</strong> 的认知转变。</p>
+<hr>
+<h2 id="二工程知识的四个层级">二、工程知识的四个层级
+</h2><p>工程知识可以按照认知范围划分为四个层级。</p>
+<h3 id="1-第一层物理原理">1. 第一层：物理原理
+</h3><p>研究设备背后的自然规律。</p>
+<p>例如：</p>
+<ul>
+<li>流体力学：流体为什么流动，压力与流量之间有什么关系？</li>
+<li>热力学：热量如何传递，温度如何变化？</li>
+<li>电磁学：电压、电流、电磁感应的本质是什么？</li>
+<li>材料力学：设备为什么会变形、疲劳或破坏？</li>
+<li>化学原理：不同物质之间如何发生反应？</li>
+</ul>
+<p>这一层回答：<strong>为什么设备能够工作？</strong></p>
+<h3 id="2-第二层设备技术">2. 第二层：设备技术
+</h3><p>将物理原理转化为具体设备、结构和技术方案。</p>
+<p>例如：</p>
+<ul>
+<li>如何设计一台泵？</li>
+<li>如何选择压力传感器？</li>
+<li>如何设计机械结构？</li>
+<li>如何实现 PLC 控制？</li>
+<li>如何设计模拟信号调理电路？</li>
+<li>如何实现 Modbus 通信？</li>
+</ul>
+<p>这一层回答：<strong>如何设计、制造、控制和维护某个设备？</strong></p>
+<h3 id="3-第三层工程系统">3. 第三层：工程系统
+</h3><p>将多个设备、子系统和技术模块组合起来，使其共同完成一个工程目标。</p>
+<p>例如：</p>
+<ul>
+<li>多台泵如何构成供水系统？</li>
+<li>多个传感器如何构成测量系统？</li>
+<li>PLC、DCS、执行器和仪表如何构成控制系统？</li>
+<li>锅炉、SCR、引风机及烟道如何构成完整的烟气处理系统？</li>
+</ul>
+<p>这一层回答：<strong>多个设备如何协同工作，最终实现整体功能？</strong></p>
+<h3 id="4-第四层生产运行与安全管理">4. 第四层：生产运行与安全管理
+</h3><p>关注整个工程系统在真实生产环境中如何安全、稳定、持续运行。</p>
+<p>例如：</p>
+<ul>
+<li>设备启停顺序如何确定？</li>
+<li>检修时如何隔离危险能源？</li>
+<li>设备发生故障时如何避免影响其他系统？</li>
+<li>如何进行操作许可、风险辨识及安全确认？</li>
+<li>如何保证设备维护后正确恢复运行？</li>
+</ul>
+<p>这一层回答：<strong>如何让整个系统在真实生产环境中安全、可靠地运行？</strong></p>
+<hr>
+<h2 id="三设备技术与工程系统的本质区别">三、设备技术与工程系统的本质区别
+</h2><div class="table-wrapper"><table>
+	<thead>
+			<tr>
+					<th>对比维度</th>
+					<th>设备技术</th>
+					<th>工程系统</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>研究对象</td>
+					<td>单个设备、模块或部件</td>
+					<td>多个设备及其相互关系</td>
+			</tr>
+			<tr>
+					<td>关注重点</td>
+					<td>原理、性能、参数、结构</td>
+					<td>功能、流程、接口、协同、约束</td>
+			</tr>
+			<tr>
+					<td>问题范围</td>
+					<td>局部问题</td>
+					<td>整体问题</td>
+			</tr>
+			<tr>
+					<td>分析方法</td>
+					<td>计算、实验、设计、调试</td>
+					<td>系统分析、流程分析、功能分解、风险分析</td>
+			</tr>
+			<tr>
+					<td>典型问题</td>
+					<td>传感器精度是多少？</td>
+					<td>测量结果是否能够满足整个控制系统的要求？</td>
+			</tr>
+			<tr>
+					<td>故障分析</td>
+					<td>哪个部件损坏？</td>
+					<td>故障如何传播？会影响哪些子系统？</td>
+			</tr>
+			<tr>
+					<td>优化目标</td>
+					<td>提高单设备性能</td>
+					<td>提高整个系统的综合性能</td>
+			</tr>
+	</tbody>
+</table></div>
+<p>需要注意：<strong>系统性能并不等于各个设备性能的简单相加。</strong></p>
+<p>一个设备即使性能非常优秀，如果与其他设备之间的接口不匹配、控制逻辑不合理、工艺条件不适合，也可能无法发挥应有的性能。</p>
+<hr>
+<h2 id="四什么是工程系统">四、什么是工程系统？
+</h2><p>工程系统是由多个相互关联的组成部分，通过一定的结构、接口、信息交换及运行机制，共同完成特定目标的整体。</p>
+<p>一个工程系统通常包含以下要素：</p>
+<h3 id="1-目标objective">1. 目标（Objective）
+</h3><p>系统为什么存在？</p>
+<p>例如：</p>
+<ul>
+<li>将烟气中的 NOx 降低到规定排放限值以内；</li>
+<li>将工业水输送至指定位置；</li>
+<li>将某个过程温度稳定在设定范围；</li>
+<li>实现设备自动运行并减少人工干预。</li>
+</ul>
+<h3 id="2-输入input">2. 输入（Input）
+</h3><p>系统需要什么才能运行？</p>
+<p>例如：</p>
+<ul>
+<li>原料或介质；</li>
+<li>电能；</li>
+<li>气源；</li>
+<li>控制指令；</li>
+<li>测量信号；</li>
+<li>操作人员输入。</li>
+</ul>
+<h3 id="3-组成部分components">3. 组成部分（Components）
+</h3><p>系统由哪些设备、模块和子系统构成？</p>
+<p>例如：</p>
+<ul>
+<li>传感器；</li>
+<li>执行器；</li>
+<li>泵；</li>
+<li>阀门；</li>
+<li>控制器；</li>
+<li>管路；</li>
+<li>电气设备；</li>
+<li>软件。</li>
+</ul>
+<h3 id="4-接口interface">4. 接口（Interface）
+</h3><p>各组成部分之间如何连接和交互？</p>
+<p>例如：</p>
+<ul>
+<li>机械接口：法兰、螺纹、支架、安装尺寸；</li>
+<li>电气接口：供电电压、接线方式；</li>
+<li>信号接口：4–20 mA、0–10 V、RS485；</li>
+<li>通信接口：Modbus RTU、Modbus TCP、OPC UA；</li>
+<li>软件接口：变量、数据结构、API；</li>
+<li>工艺接口：压力、温度、流量、介质组成。</li>
+</ul>
+<h3 id="5-约束constraints">5. 约束（Constraints）
+</h3><p>系统运行受到哪些限制？</p>
+<p>例如：</p>
+<ul>
+<li>温度、压力、流量范围；</li>
+<li>设备额定能力；</li>
+<li>排放标准；</li>
+<li>安全规范；</li>
+<li>预算；</li>
+<li>安装空间；</li>
+<li>响应速度；</li>
+<li>维护条件。</li>
+</ul>
+<h3 id="6-输出output">6. 输出（Output）
+</h3><p>系统最终需要产生什么结果？</p>
+<p>例如：</p>
+<ul>
+<li>合格的测量数据；</li>
+<li>达标的烟气排放；</li>
+<li>稳定的温度；</li>
+<li>满足工艺要求的流量；</li>
+<li>设备正常运行状态。</li>
+</ul>
+<hr>
+<h2 id="五以-cems-为例从设备到系统">五、以 CEMS 为例：从设备到系统
+</h2><p>如果从设备技术角度理解 CEMS，我们可能会将其拆解为：</p>
+<ul>
+<li>NOx 分析仪；</li>
+<li>SO2 分析仪；</li>
+<li>O2 分析仪；</li>
+<li>温度传感器；</li>
+<li>压力传感器；</li>
+<li>流量测量装置；</li>
+<li>采样探头；</li>
+<li>采样管线；</li>
+<li>预处理系统；</li>
+<li>PLC；</li>
+<li>数据采集软件。</li>
+</ul>
+<p>这些设备分别具有各自的技术参数。</p>
+<p>但从工程系统角度来看，CEMS 的目标并不是让这些设备分别正常运行，而是：</p>
+<p><strong>持续、准确、可靠地获取烟气排放数据，并完成数据处理、传输、存储及相关监管要求。</strong></p>
+<p>因此，系统分析需要关注以下关系。</p>
+<h3 id="51-测量链路">5.1 测量链路
+</h3><p>烟气 → 采样探头 → 采样管线 → 预处理系统 → 分析仪 → 信号输出 → 数据采集系统 → 数据存储及上传。</p>
+<p>任何一个环节出现问题，都可能影响最终测量结果。</p>
+<p>例如：</p>
+<ul>
+<li>采样探头堵塞：采样量不足；</li>
+<li>采样管线泄漏：样气被稀释；</li>
+<li>冷凝器异常：水分处理不符合预期；</li>
+<li>过滤器堵塞：流量下降；</li>
+<li>分析仪漂移：测量值产生偏差；</li>
+<li>通信异常：数据无法正常传输；</li>
+<li>软件处理错误：数据计算或显示错误。</li>
+</ul>
+<p>从设备角度看，可能每个模块都能够正常运行。</p>
+<p>但从系统角度看：</p>
+<blockquote>
+<p>只要完整测量链路不能正确实现测量目标，CEMS 就不能被认为是正常工作的。</p>
+</blockquote>
+<h3 id="52-系统可靠性">5.2 系统可靠性
+</h3><p>假设一个系统由多个串联环节构成，且每个环节都必须正常工作才能完成系统功能。</p>
+<p>在各环节故障相互独立的简化假设下，系统可靠性可以表示为：</p>
+<p>$$<br>
+R_{\text{system}}=\prod_{i=1}^{n}R_i<br>
+$$</p>
+<p>其中：</p>
+<ul>
+<li>$R_{\text{system}}$：系统可靠性；</li>
+<li>$R_i$：第 $i$ 个环节的可靠性；</li>
+<li>$n$：串联环节数量。</li>
+</ul>
+<p>例如，某测量链路包含 5 个环节，每个环节的可靠性均为 99%。</p>
+<p>则：</p>
+<p>$$<br>
+R_{\text{system}}=0.99^5\approx95.1%<br>
+$$</p>
+<p>这说明即使各个设备单独具有较高可靠性，多个环节串联后，整个系统的可靠性仍然可能下降。</p>
+<p>因此，工程系统不仅需要提高单个设备的可靠性，还需要：</p>
+<ul>
+<li>减少不必要的系统复杂度；</li>
+<li>优化接口；</li>
+<li>设计故障诊断机制；</li>
+<li>采取冗余措施；</li>
+<li>进行定期维护；</li>
+<li>提高系统可维护性。</li>
+</ul>
+<hr>
+<h2 id="六工程系统最重要的思维方式关注接口">六、工程系统最重要的思维方式：关注接口
+</h2><p>在工程实践中，很多问题并不是设备本身出现故障，而是设备之间的接口存在问题。</p>
+<h3 id="61-机械接口">6.1 机械接口
+</h3><p>例如：</p>
+<ul>
+<li>法兰标准不一致；</li>
+<li>安装尺寸不匹配；</li>
+<li>管道应力影响设备；</li>
+<li>设备振动传递；</li>
+<li>安装空间不足。</li>
+</ul>
+<h3 id="62-电气接口">6.2 电气接口
+</h3><p>例如：</p>
+<ul>
+<li>24 VDC 与 220 VAC 供电不匹配；</li>
+<li>接地方式不合理；</li>
+<li>信号线屏蔽处理不正确；</li>
+<li>输入输出电气特性不匹配。</li>
+</ul>
+<h3 id="63-信号接口">6.3 信号接口
+</h3><p>例如：</p>
+<ul>
+<li>4–20 mA 信号量程配置错误；</li>
+<li>0–10 V 与 4–20 mA 混淆；</li>
+<li>模拟信号接线极性错误；</li>
+<li>PLC 输入模块与现场仪表输出不匹配。</li>
+</ul>
+<h3 id="64-通信接口">6.4 通信接口
+</h3><p>例如：</p>
+<ul>
+<li>波特率不一致；</li>
+<li>Modbus 地址错误；</li>
+<li>数据类型不匹配；</li>
+<li>字节序或寄存器顺序错误；</li>
+<li>通信协议实现不一致。</li>
+</ul>
+<h3 id="65-控制接口">6.5 控制接口
+</h3><p>例如：</p>
+<ul>
+<li>PLC 输出与执行器控制要求不匹配；</li>
+<li>PID 输出方向设置错误；</li>
+<li>自动控制与手动控制切换条件不合理；</li>
+<li>联锁条件遗漏；</li>
+<li>多个控制回路之间相互影响。</li>
+</ul>
+<p>工程系统中的接口问题具有一个典型特点：<strong>每个设备单独检查可能都没有问题，但组合起来却无法正常工作。</strong></p>
+<p>因此，工程师不能只熟悉自己的设备，还必须理解设备与其他系统之间的接口关系。</p>
+<hr>
+<h2 id="七系统工程中的功能分解">七、系统工程中的功能分解
+</h2><p>当一个工程系统过于复杂时，可以通过功能分解，将整体目标拆解为多个子功能。</p>
+<p>以 SCR 脱硝系统为例：</p>
+<h3 id="总体目标">总体目标
+</h3><p>降低烟气中的 NOx 排放浓度。</p>
+<h3 id="功能分解">功能分解
+</h3><ol>
+<li>获取烟气 NOx 测量值；</li>
+<li>获取烟气流量及相关工况参数；</li>
+<li>计算脱硝需求；</li>
+<li>生成喷氨控制指令；</li>
+<li>调节喷氨流量；</li>
+<li>通过催化剂完成化学反应；</li>
+<li>监测出口 NOx；</li>
+<li>根据出口 NOx 反馈修正喷氨量；</li>
+<li>监测系统运行状态及异常情况。</li>
+</ol>
+<p>对应的系统结构可以表示为：</p>
+<div class="mermaid">
+  flowchart TD
+    A[SCR脱硝系统目标] --> B[测量系统]
+    A --> C[控制系统]
+    A --> D[执行系统]
+    A --> E[反应系统]
+    A --> F[监测与保护系统]
+
+    B --> B1[入口NOx]
+    B --> B2[出口NOx]
+    B --> B3[烟气流量]
+
+    C --> C1[控制算法]
+    C --> C2[设定值计算]
+    C --> C3[反馈调节]
+
+    D --> D1[喷氨调节阀]
+    D --> D2[喷氨管路]
+
+    E --> E1[氨与NOx反应]
+    E --> E2[催化剂]
+
+    F --> F1[报警]
+    F --> F2[联锁]
+    F --> F3[设备状态监测]
+</div>
+<p>功能分解能够帮助工程师回答：</p>
+<ul>
+<li>哪个模块负责测量？</li>
+<li>哪个模块负责计算？</li>
+<li>哪个模块负责执行？</li>
+<li>哪个模块负责反馈？</li>
+<li>哪个模块负责安全保护？</li>
+<li>如果某个功能失效，系统会怎样？</li>
+</ul>
+<hr>
+<h2 id="八工程系统不仅需要功能还需要安全约束">八、工程系统不仅需要功能，还需要安全约束
+</h2><p>正常情况下，系统需要实现预定功能。</p>
+<p>但工程系统还必须考虑：<strong>在异常情况下，系统应该如何响应？</strong></p>
+<p>例如：</p>
+<div class="table-wrapper"><table>
+	<thead>
+			<tr>
+					<th>正常功能</th>
+					<th>异常情况</th>
+					<th>系统应考虑的响应</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>分析仪测量 NOx</td>
+					<td>分析仪故障</td>
+					<td>故障报警、异常数据识别</td>
+			</tr>
+			<tr>
+					<td>调节阀控制喷氨量</td>
+					<td>阀门卡涩</td>
+					<td>故障识别、限制控制输出</td>
+			</tr>
+			<tr>
+					<td>PLC 控制设备</td>
+					<td>PLC 故障</td>
+					<td>进入预定义安全状态</td>
+			</tr>
+			<tr>
+					<td>采样系统输送样气</td>
+					<td>采样管线堵塞</td>
+					<td>流量异常检测、报警</td>
+			</tr>
+			<tr>
+					<td>自动控制</td>
+					<td>传感器信号异常</td>
+					<td>控制模式切换或保护策略</td>
+			</tr>
+	</tbody>
+</table></div>
+<p>这里涉及几个重要概念：</p>
+<ul>
+<li><strong>故障（Fault）</strong>：系统或部件出现异常，例如传感器损坏。</li>
+<li><strong>失效（Failure）</strong>：系统无法继续完成预定功能，例如 NOx 测量中断。</li>
+<li><strong>危险（Hazard）</strong>：可能导致人员、设备或环境损害的状态。</li>
+<li><strong>风险（Risk）</strong>：危险发生的可能性与后果的综合考量。</li>
+<li><strong>安全状态（Safe State）</strong>：在特定系统及风险分析下，能够将危险控制在可接受范围内的状态。</li>
+</ul>
+<p>需要注意，安全状态并不一定意味着所有设备都停止运行。某些工艺系统中，突然停机反而可能产生更大的危险，因此必须依据具体工艺及安全设计确定。</p>
+<hr>
+<h2 id="九从设备设计转向系统设计工程师需要改变哪些思维">九、从设备设计转向系统设计，工程师需要改变哪些思维？
+</h2><h3 id="思维一从关注设备参数转向关注系统性能">思维一：从关注设备参数转向关注系统性能
+</h3><p>不要只问：</p>
+<blockquote>
+<p>这个分析仪精度是多少？</p>
+</blockquote>
+<p>还需要问：</p>
+<blockquote>
+<p>从采样到最终数据输出，整个测量系统的误差由哪些环节构成？</p>
+</blockquote>
+<hr>
+<h3 id="思维二从关注单点故障转向关注故障传播">思维二：从关注单点故障转向关注故障传播
+</h3><p>不要只问：</p>
+<blockquote>
+<p>这个设备坏了会怎样？</p>
+</blockquote>
+<p>还需要问：</p>
+<blockquote>
+<p>这个设备故障会影响哪些下游设备？会导致什么系统状态？有没有检测和隔离机制？</p>
+</blockquote>
+<hr>
+<h3 id="思维三从关注设备连接转向关注接口">思维三：从关注设备连接转向关注接口
+</h3><p>不要只问：</p>
+<blockquote>
+<p>这两台设备能不能接起来？</p>
+</blockquote>
+<p>还需要问：</p>
+<blockquote>
+<p>它们的机械、电气、信号、通信、控制和工艺接口是否匹配？</p>
+</blockquote>
+<hr>
+<h3 id="思维四从关注正常运行转向关注全生命周期">思维四：从关注正常运行转向关注全生命周期
+</h3><p>工程系统需要考虑：</p>
+<ul>
+<li>设计；</li>
+<li>采购；</li>
+<li>安装；</li>
+<li>调试；</li>
+<li>运行；</li>
+<li>故障处理；</li>
+<li>维护；</li>
+<li>改造；</li>
+<li>停运；</li>
+<li>拆除。</li>
+</ul>
+<p>一个只在正常运行状态下表现良好的系统，并不一定是优秀的工程系统。</p>
+<hr>
+<h3 id="思维五从个人经验转向标准化可验证的流程">思维五：从个人经验转向标准化、可验证的流程
+</h3><p>工程经验很重要，但经验需要转化为：</p>
+<ul>
+<li>设计规范；</li>
+<li>操作规程；</li>
+<li>检查清单；</li>
+<li>测试方案；</li>
+<li>验收标准；</li>
+<li>故障诊断方法；</li>
+<li>安全管理制度。</li>
+</ul>
+<p>这就是为什么工程现场会出现操作票、工作票、SOP、LOTO 等制度。</p>
+<p>它们的本质都是将工程经验和安全要求转化为可执行、可检查、可追溯的机制。</p>
+<hr>
+<h2 id="十如何在日常工作中培养系统工程思维">十、如何在日常工作中培养系统工程思维？
+</h2><p>以后接触任何设备、项目或技术问题，都可以尝试使用以下分析框架。</p>
+<h3 id="-目标">① 目标
+</h3><p>这个系统最终要完成什么任务？</p>
+<h3 id="-组成">② 组成
+</h3><p>系统由哪些设备、模块和子系统构成？</p>
+<h3 id="-流程">③ 流程
+</h3><p>能量、物质、信号和控制指令如何流动？</p>
+<h3 id="-接口">④ 接口
+</h3><p>各设备之间的机械、电气、信号、通信和工艺接口是什么？</p>
+<h3 id="-约束">⑤ 约束
+</h3><p>系统受到哪些工艺、安全、环境、性能和成本约束？</p>
+<h3 id="-故障">⑥ 故障
+</h3><p>某个环节发生异常，会影响哪些部分？</p>
+<h3 id="-安全">⑦ 安全
+</h3><p>系统在正常、异常及检修状态下分别如何保证安全？</p>
+<h3 id="-验证">⑧ 验证
+</h3><p>如何证明整个系统真正实现了设计目标？</p>
+<hr>
+<h2 id="十一总结">十一、总结
+</h2><p>工程师的成长并不是从机械转向电气，从 PLC 转向 DCS，或者掌握越来越多软件工具。</p>
+<p>真正重要的能力升级是：<strong>从理解单个设备，逐渐理解设备之间的关系；从解决局部技术问题，逐渐解决系统级工程问题。</strong></p>
+<p>设备技术是工程系统的基础。系统工程则将设备、工艺、控制、接口、安全、运行及维护整合起来，形成一个能够实现工程目标的整体。</p>
+<p>当你开始不再只问「这个设备怎么工作」，而是进一步问「它为什么被放在这个位置」「它与其他设备如何协同」「故障会如何传播」「系统如何保证安全」「如何验证整体功能」，你就已经开始建立系统工程思维。</p>
+
+</section>
+
+
+    <footer class="article-footer">
+    
+
+    
+    <section class="article-copyright">
+        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <circle cx="12" cy="12" r="9" />
+  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
+</svg>
+
+
+
+        <span>Licensed under CC BY-NC-SA 4.0</span>
+    </section>
+    </footer>
+
+
+    
+        <link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI&#43;WdtXRGWt2kTvGFasHpSy3SV"crossorigin="anonymous"
+            ><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG&#43;vnGctmUb0ZY0l8"crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"integrity="sha384-&#43;VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4&#43;/RRE05"crossorigin="anonymous"
+                defer
+                >
+            </script><script>
+    window.addEventListener("DOMContentLoaded", () => {
+        renderMathInElement(document.body, {
+            delimiters: [
+                { left: "$$", right: "$$", display: true },
+                { left: "$", right: "$", display: false },
+                { left: "\\(", right: "\\)", display: false },
+                { left: "\\[", right: "\\]", display: true }
+            ],
+            ignoredClasses: ["gist"]
+        });})
+</script>
+    
+</article>
+
+    
+
+    
+
+     
+    
+        
+    <div id="gitalk-container"></div>
+<link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/gitalk@1.7.2/dist/gitalk.css"
+/>
+<script src="https://cdn.jsdelivr.net/npm/gitalk@1.7.2/dist/gitalk.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/blueimp-md5@2.18.0/js/md5.min.js"></script>
+<script>
+    const gitalk = new Gitalk({
+        clientID: "Ov23liPkB211Cu82mYQR",
+        clientSecret: "e6606e92a24b5bd34ea7a348491478ab478f5fad",
+        repo: "teaize.github.io",
+        owner: "teaize",
+        admin: ["teaize"],
+        distractionFreeMode: false, 
+        id: md5(location.pathname), 
+    });
+    (function () {
+        if (
+            ["localhost", "127.0.0.1"].indexOf(window.location.hostname) != -1
+        ) {
+            document.getElementById("gitalk-container").innerHTML =
+                "Gitalk comments not available by default when the website is previewed locally.";
+            return;
+        }
+        gitalk.render("gitalk-container");
+    })();
+</script>
+
+
+
+    
+
+    <footer class="site-footer">
+    <section class="copyright">
+        &copy; 
+        
+            2024 - 
+        
+        2026 Coffity
+    </section>
+    
+    <section class="powerby">
+        
+
+
+    </section>
+	
+	
+		<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+		<script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+	
+</footer>
+
+
+    
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    
+    <div class="pswp__bg"></div>
+
+    
+    <div class="pswp__scroll-wrap">
+
+        
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                
+                
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                        <div class="pswp__preloader__cut">
+                            <div class="pswp__preloader__donut"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
+                defer
+                >
+            </script><script 
+                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
+                defer
+                >
+            </script><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
+            ><link 
+                rel="stylesheet" 
+                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
+            >
+
+            </main>
+        </div>
+        <script 
+                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
+                
+                >
+            </script><script type="text/javascript" src="/ts/main.js" defer></script>
+<script>
+    (function () {
+        const customFont = document.createElement('link');
+        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+
+        customFont.type = "text/css";
+        customFont.rel = "stylesheet";
+
+        document.head.appendChild(customFont);
+    }());
+</script>
+
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ 
+    startOnLoad: true,
+    theme: 'base', 
+    securityLevel: 'loose',
+  });
+</script>
+
+    </body>
+</html>
